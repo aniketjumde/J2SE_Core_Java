@@ -9,7 +9,7 @@ public class Demo
             return 0;
         }
        
-       int ans =n+fab(n-1);
+       int ans =n+fab(n-1);0
        System.out.println(ans);
        return ans;
        

@@ -1,27 +1,43 @@
-// Online Java Compiler
-// Use this editor to write, compile and run your Java code online
 import java.util.Scanner;
 
-class Main {
-   public static void main(String[] args) {
+public class Main {
+    public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         int t = scanner.nextInt();
-        scanner.nextLine();   // consume leftover newline
-
 
         while (t-- > 0) {
             int n = scanner.nextInt();
-            scanner.nextLine();   // consume leftover newline
-
             String s = scanner.next();
 
-
             // Your code goes here s
-            char arr[]=s.toCharArray();
-            for(int i=0;i<arr.length;i++)
+            StringBuilder ans=new StringBuilder();
+            for(int i=0;i<n;i+=2)
             {
-                System.out.println(arr[i]);
+                String pair=""+s.charAt(i)+s.charAt(i+1);
+                
+                if(pair.equals("00"))
+                {
+                    ans.append("A");
+                }
+                else if(pair.equals("11"))
+                {
+                    ans.append("G");
+                }
+                else if(pair.equals("10"))
+                {
+                    ans.append("C");
+                }
+                else if(pair.equals("01"))
+                {
+                    ans.append("T");
+                }
+                
+
             }
+            
+            System.out.println(ans.toString());
+
+            
         }
     }
 }

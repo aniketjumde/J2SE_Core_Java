@@ -14,11 +14,13 @@ class Stack
 {
     private Node top;
     
-    public Stack() {
+    public Stack() 
+    {
         this.top = null;
     }
     
-    public void push(int data) {
+    public void push(int data) 
+    {
         Node newNode = new Node(data);
         newNode.next = top;
         top = newNode;

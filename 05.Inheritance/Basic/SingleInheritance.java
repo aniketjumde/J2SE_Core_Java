@@ -32,7 +32,9 @@ public class  SingleInheritance
 		System.out.println("--------------------------------------------------------------");
 
 		B ob2=new B();
-		ob2.show();
+		// ob2.show();
+				ob2.display();
+
 
 		System.out.println("--------------------------------------------------------------");
 
